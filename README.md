@@ -12,6 +12,14 @@ It exists primarily as a readable, auditable code sample rather than a separatel
 
 > Use the live demo to test classification and ranking examples in the browser, then inspect the implementation to see the exact scoring behavior with no framework noise and no server-side abstraction.
 
+## Install
+
+Not published to npm. Install from a tag, which builds `dist` during installation:
+
+```bash
+npm i github:pixelbrew-studio/eval-metrics-ts#v0.1.1
+```
+
 ## Local Use
 
 ```bash
